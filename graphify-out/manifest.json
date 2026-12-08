@@ -1,0 +1,202 @@
+{
+  ".claude/launch.json": {
+    "mtime": 1778612446.2873938,
+    "ast_hash": "756222f5f4871feffbc24554cb04e189",
+    "semantic_hash": ""
+  },
+  "js/main.js": {
+    "mtime": 1783623205.7916343,
+    "ast_hash": "a568b4992e774f7f247e0d1706b44995",
+    "semantic_hash": ""
+  },
+  "js/work.js": {
+    "mtime": 1783623205.7940617,
+    "ast_hash": "14693c53fde47613498f8a02c893595a",
+    "semantic_hash": ""
+  },
+  "vercel.json": {
+    "mtime": 1783367401.7196875,
+    "ast_hash": "61b626c20c6385bb8961f6a64d18c7a2",
+    "semantic_hash": ""
+  },
+  "SESSION_NOTES_2026-07-06.md": {
+    "mtime": 1783416710.7951927,
+    "ast_hash": "499ee3c2a9504e8c81493c049b804425",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1783623205.787455,
+    "ast_hash": "87f3f4ed463289dc5894dfebf9a9fabf",
+    "semantic_hash": ""
+  },
+  "work-page-copy.md": {
+    "mtime": 1783416710.7984755,
+    "ast_hash": "b78f6081bdcc440bbf1583c35b7af2f6",
+    "semantic_hash": ""
+  },
+  "work/ai-ads-marketing.html": {
+    "mtime": 1783623205.7974741,
+    "ast_hash": "e6a94f5f1d5d832fb3804a12fe9a18e0",
+    "semantic_hash": ""
+  },
+  "work/brand-development.html": {
+    "mtime": 1783623205.8004124,
+    "ast_hash": "699ff89b5f186bcf3591a11bf58ad1ab",
+    "semantic_hash": ""
+  },
+  "work/content-creation.html": {
+    "mtime": 1783623205.8031578,
+    "ast_hash": "16cb817c8981b796c855e976e00dc2de",
+    "semantic_hash": ""
+  },
+  "work/creative-direction.html": {
+    "mtime": 1783623205.8053303,
+    "ast_hash": "a326a49bdad7020a6051a2399f7192b2",
+    "semantic_hash": ""
+  },
+  "work/creative-strategy.html": {
+    "mtime": 1783623205.807082,
+    "ast_hash": "c290be711323e1e37cd7f4a9fe4ed5c0",
+    "semantic_hash": ""
+  },
+  "work/web-development.html": {
+    "mtime": 1783963711.3395152,
+    "ast_hash": "34ab2821c3dcfe2be41fa8ead1ab9a92",
+    "semantic_hash": ""
+  },
+  "assets/beauty-enhanced/Hero Image.png": {
+    "mtime": 1775853441.659995,
+    "ast_hash": "e23fa519164eee619b86704c63eaacb3",
+    "semantic_hash": ""
+  },
+  "assets/freckle-eyewear/IMage 1.jpg": {
+    "mtime": 1778848786.5606823,
+    "ast_hash": "1aea892c02026ce1aa62cae401a18837",
+    "semantic_hash": ""
+  },
+  "assets/frozy/Frozy Cooler Hero.png": {
+    "mtime": 1775748218.5988483,
+    "ast_hash": "cbc47600086483d0545fe237ddb6d3a9",
+    "semantic_hash": ""
+  },
+  "assets/frozy/Partner With Us Image.png": {
+    "mtime": 1776119016.9967647,
+    "ast_hash": "16381ecb364971b8f69deaf5538af7c1",
+    "semantic_hash": ""
+  },
+  "assets/images/aesop-1.png": {
+    "mtime": 1783417907.1309333,
+    "ast_hash": "88ff77d425d8181c1ce9d1adf6938233",
+    "semantic_hash": ""
+  },
+  "assets/images/aesop-2.png": {
+    "mtime": 1783417907.1372516,
+    "ast_hash": "01fb7471bbaa4c9a1a8ed49b772de229",
+    "semantic_hash": ""
+  },
+  "assets/images/aesop-3.png": {
+    "mtime": 1783417907.146024,
+    "ast_hash": "6e5cb74d43902ee2e59a686263de8283",
+    "semantic_hash": ""
+  },
+  "assets/images/cadence-1.png": {
+    "mtime": 1783417907.1588695,
+    "ast_hash": "bb6f8d3cc92ef5395bb57cada170e230",
+    "semantic_hash": ""
+  },
+  "assets/images/cadence-2.png": {
+    "mtime": 1783417907.176968,
+    "ast_hash": "5f46b17713c9e829e881da40268a25a9",
+    "semantic_hash": ""
+  },
+  "assets/images/cadence-3.png": {
+    "mtime": 1783417907.182599,
+    "ast_hash": "1a78b2327d33892550b9acd08e9b5ded",
+    "semantic_hash": ""
+  },
+  "assets/images/cadence-4.png": {
+    "mtime": 1783417907.1905935,
+    "ast_hash": "7b34e365da237668ae1a0a84342675ff",
+    "semantic_hash": ""
+  },
+  "assets/images/frozy-1.png": {
+    "mtime": 1783417907.2070847,
+    "ast_hash": "4269d66d1383e2ad7d03e863f9166e41",
+    "semantic_hash": ""
+  },
+  "assets/images/frozy-2.png": {
+    "mtime": 1783417907.2240448,
+    "ast_hash": "753731b7306a69103ba88a62416546ba",
+    "semantic_hash": ""
+  },
+  "assets/images/frozy-3.png": {
+    "mtime": 1783417907.2399635,
+    "ast_hash": "63ffcf4518135bfd1448df6a639786f1",
+    "semantic_hash": ""
+  },
+  "assets/images/frozy-4.png": {
+    "mtime": 1783417907.2600253,
+    "ast_hash": "23de6c2e62ecc0aeab291c1660994bb6",
+    "semantic_hash": ""
+  },
+  "assets/images/headshot.png": {
+    "mtime": 1777778996.9303298,
+    "ast_hash": "86e227583b9f8b0537791a734f3ec59a",
+    "semantic_hash": ""
+  },
+  "assets/images/sevenlyx-1.png": {
+    "mtime": 1783417907.2600253,
+    "ast_hash": "0de5b6a116155deed6805d75298ca38e",
+    "semantic_hash": ""
+  },
+  "assets/images/sevenlyx-2.png": {
+    "mtime": 1783417907.3334603,
+    "ast_hash": "d9f64a9fd9337cf1215d373638672857",
+    "semantic_hash": ""
+  },
+  "assets/images/sevenlyx-3.png": {
+    "mtime": 1783417907.343187,
+    "ast_hash": "0dcfa31ac5e6ff6a3d0b1c16d12e7525",
+    "semantic_hash": ""
+  },
+  "assets/images/sevenlyx-4.png": {
+    "mtime": 1783417907.3906403,
+    "ast_hash": "0f0b6a18b68575ec870e99fa0e9227d5",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-ai-ads.png": {
+    "mtime": 1783623205.4599578,
+    "ast_hash": "1b4c2179e8864d4d15dc7e615b83d06f",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-brand-dev.png": {
+    "mtime": 1783623205.5740836,
+    "ast_hash": "4726f76a8fab824cbcfb73ecfc418035",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-content-creation.jpg": {
+    "mtime": 1783623205.5766895,
+    "ast_hash": "a268fc3b6e45c24000788952d522de77",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-creative-direction.png": {
+    "mtime": 1783623205.6743932,
+    "ast_hash": "9262ec3da1f5f8086dc007181bc060cc",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-creative-strategy.png": {
+    "mtime": 1783623205.774753,
+    "ast_hash": "af3185fab94eaddc307c9173db8a5bcf",
+    "semantic_hash": ""
+  },
+  "assets/images/thumb-web-dev.jpg": {
+    "mtime": 1783623205.7765112,
+    "ast_hash": "64e5426f44a4aaa4412bac5c1d30759b",
+    "semantic_hash": ""
+  },
+  "assets/nental/112.png": {
+    "mtime": 1778849089.4369326,
+    "ast_hash": "5f6266be8f2c947a78ee2a139f29dbd8",
+    "semantic_hash": ""
+  }
+}

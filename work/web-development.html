@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development - Thami Nqola</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/webdev-shared.css">
+  <link rel="stylesheet" href="../css/webdev-desktop.css" media="(min-width: 769px)">
+  <link rel="stylesheet" href="../css/webdev-mobile.css" media="(max-width: 768px)">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="/" class="navbar__brand">
+        <img src="../assets/images/headshot.png" alt="Thami Nqola" class="navbar__avatar-img">
+        <span class="navbar__name">Thami Nqola</span>
+      </a>
+      <div class="navbar__links">
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/#how-i-work">Process</a>
+        <a href="/#contact">Contact</a>
+      </div>
+      <div class="navbar__right">
+        <a href="mailto:yuuninqola@gmail.com" class="navbar__mail" aria-label="Send email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+        </a>
+        <a href="/#contact" class="navbar__cta">Get in Touch <span>&rarr;</span></a>
+      </div>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile" id="mobileMenu">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/#how-i-work">Process</a>
+      <a href="/#contact">Contact</a>
+      <a href="/#contact" class="navbar__cta navbar__cta--mobile">Get in Touch &rarr;</a>
+    </div>
+  </nav>
+
+  <div class="work-cat-strip">
+    <a href="/work/creative-strategy" class="work-cat-strip__link">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="work-cat-strip__link-label">Creative Strategy</span>
+    </a>
+    <span class="work-cat-strip__current">Web Development</span>
+    <a href="/work/ai-ads-marketing" class="work-cat-strip__link work-cat-strip__link--next">
+      <span class="work-cat-strip__link-label">AI Ads / Marketing</span>
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+
+  <main>
+    <header class="work-page-header wd-header">
+      <span class="section__badge">Work / 06</span>
+      <h1 class="work-page-title">Web Development</h1>
+      <p class="work-page-desc">Custom websites, landing pages, and digital infrastructure.</p>
+    </header>
+
+    <div class="work-projects wd-gallery">
+
+      <!-- Web Development gallery. One shared markup for desktop + mobile.
+           Presentation is split by device: css/webdev-desktop.css (>=769px),
+           css/webdev-mobile.css (<=768px). Shared basics: css/webdev-shared.css.
+           To add/reorder a project, edit the <li> items below. -->
+      <ul class="wd-grid" id="webdevGrid">
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://ozyde.com" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/ozyde.webp" srcset="../assets/webdev/ozyde-640.webp 640w, ../assets/webdev/ozyde.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" fetchpriority="high">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Ozyde</span>
+                <span class="wd-card__type">Dress Rentals & Custom Gowns</span>
+                <span class="wd-card__host">ozyde.com</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Ozyde, Dress Rentals & Custom Gowns. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://siriusstays.co.za" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/sirius-stays.webp" srcset="../assets/webdev/sirius-stays-640.webp 640w, ../assets/webdev/sirius-stays.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" fetchpriority="high">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Sirius Stays</span>
+                <span class="wd-card__type">Interior Design & Property Setup</span>
+                <span class="wd-card__host">siriusstays.co.za</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Sirius Stays, Interior Design & Property Setup. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://smomo-redesign.vercel.app/" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/smomo.webp" srcset="../assets/webdev/smomo-640.webp 640w, ../assets/webdev/smomo.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" fetchpriority="high">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">SMOMO</span>
+                <span class="wd-card__type">Beauty Talent Marketplace</span>
+                <span class="wd-card__host">smomo-redesign.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">SMOMO, Beauty Talent Marketplace. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://beauty-enhanced1.vercel.app" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/beauty-enhanced.webp" srcset="../assets/webdev/beauty-enhanced-640.webp 640w, ../assets/webdev/beauty-enhanced.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Beauty Enhanced</span>
+                <span class="wd-card__type">Nail Studio Booking Site</span>
+                <span class="wd-card__host">beauty-enhanced1.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Beauty Enhanced, Nail Studio Booking Site. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://ntity-collective.vercel.app" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/ntity-collective.webp" srcset="../assets/webdev/ntity-collective-640.webp 640w, ../assets/webdev/ntity-collective.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Ntity Collective</span>
+                <span class="wd-card__type">Brand Site</span>
+                <span class="wd-card__host">ntity-collective.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Ntity Collective, Brand Site. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://masha-ramohlale.vercel.app" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/masha-ramohlale.webp" srcset="../assets/webdev/masha-ramohlale-640.webp 640w, ../assets/webdev/masha-ramohlale.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Masha Ramohlale</span>
+                <span class="wd-card__type">Personal Brand Site</span>
+                <span class="wd-card__host">masha-ramohlale.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Masha Ramohlale, Personal Brand Site. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://freckleeyewear.com" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/freckle-eyewear.webp" srcset="../assets/webdev/freckle-eyewear-640.webp 640w, ../assets/webdev/freckle-eyewear.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Freckle Eyewear</span>
+                <span class="wd-card__type">Brand Site</span>
+                <span class="wd-card__host">freckleeyewear.com</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Freckle Eyewear, Brand Site. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://frozy-website.vercel.app" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/frozy.webp" srcset="../assets/webdev/frozy-640.webp 640w, ../assets/webdev/frozy.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Frozy</span>
+                <span class="wd-card__type">Campaign Landing Page</span>
+                <span class="wd-card__host">frozy-website.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Frozy, Campaign Landing Page. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+        <li class="wd-card">
+          <a class="wd-card__link" href="https://sophy-lovat.vercel.app" target="_blank" rel="noopener noreferrer">
+            <figure class="wd-card__media">
+              <img class="wd-card__img" src="../assets/webdev/sophy.webp" srcset="../assets/webdev/sophy-640.webp 640w, ../assets/webdev/sophy.webp 1200w" sizes="(min-width: 769px) 384px, calc(100vw - 40px)" width="1200" height="750" alt="" loading="lazy" decoding="async">
+            </figure>
+            <div class="wd-card__body">
+              <div class="wd-card__text">
+                <span class="wd-card__name">Sophy</span>
+                <span class="wd-card__type">Booking Tracker PWA</span>
+                <span class="wd-card__host">sophy-lovat.vercel.app</span>
+              </div>
+              <svg class="wd-card__arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11l6-6M6 5h5v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="wd-sr">Sophy, Booking Tracker PWA. Visit live site (opens in a new tab)</span>
+          </a>
+        </li>
+      </ul>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col footer__col--brand">
+        <div class="footer__brand">
+          <img src="../assets/images/headshot.png" alt="Thami Nqola" class="footer__avatar-img">
+          <div>
+            <p class="footer__brand-name">Thami Nqola</p>
+            <p class="footer__brand-sub">Brand Marketer &amp; Digital Strategist</p>
+          </div>
+        </div>
+        <p class="footer__bio">Building brands, content systems, and digital infrastructure for businesses that want to be hard to ignore.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigation</h4>
+        <nav class="footer__nav">
+          <a href="/#work">Work</a>
+          <a href="/#about">About</a>
+          <a href="/#how-i-work">Process</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer__col">
+        <h4>Connect</h4>
+        <div class="footer__links">
+          <a href="https://www.linkedin.com/in/thami-nqola-9aa0b3284/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:yuuninqola@gmail.com">yuuninqola@gmail.com</a>
+          <a href="https://www.instagram.com/jameel.nqola/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__bottom-inner">
+        <span>Additional case studies, strategy documents, and technical work available on request.</span>
+        <span>&copy; 2026 Thami Nqola</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/work.js"></script>
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
