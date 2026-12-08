@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/content-showcase.css">
 </head>
 <body>
 
@@ -61,6 +62,25 @@
       <p class="work-page-desc">Social content systems, copy direction, and photography direction.</p>
     </header>
 
+    <section class="cc-showcase" id="ccShowcase" aria-labelledby="ccShowcaseHeading">
+      <h2 class="cc-sr-only" id="ccShowcaseHeading">Content showcase</h2>
+      <noscript><p class="cc-noscript">Turn on JavaScript to play the reels, or watch them on <a href="https://www.instagram.com/freckleeyewear/" target="_blank" rel="noopener noreferrer">@freckleeyewear</a>.</p></noscript>
+      <ul class="cc-showcase__grid" data-cc-grid></ul>
+      <aside class="cc-showcase__aside" aria-label="Filter work by service">
+        <span class="section__badge">What We Do</span>
+        <ul class="cc-filter__list" data-cc-filters></ul>
+        <div class="cc-showcase__cta">
+          <p class="cc-showcase__cta-text">Have something that needs to stop the scroll?</p>
+          <a href="/#contact" class="btn btn--primary">Start a Project <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </aside>
+      <div class="cc-showcase__cta cc-showcase__cta--bottom">
+        <p class="cc-showcase__cta-text">Have something that needs to stop the scroll?</p>
+        <a href="/#contact" class="btn btn--primary">Start a Project <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <p class="cc-sr-only" data-cc-live aria-live="polite"></p>
+    </section>
+
     <div class="work-projects">
 
       <!-- Beauty Enhanced -->
@@ -79,10 +99,8 @@
           <span class="project-card__expand-btn project-card__expand-icon" aria-hidden="true">+</span>
         </button>
         <div class="project-card__detail">
-          <div class="project-card__media">
-            <div class="project-card__img-slot">
-              <span class="project-card__img-label">[BEAUTY ENHANCED -- NAIL PHOTOGRAPHY ASSETS]</span>
-            </div>
+          <div class="project-card__gallery">
+            <img src="../assets/beauty-enhanced/hero-1600.webp" alt="A technician in pink gloves paints a client's long red almond nails" class="project-card__gallery-img" loading="lazy" width="1600" height="846">
           </div>
           <div class="project-card__detail-inner">
             <div class="detail-col">
@@ -140,10 +158,13 @@
         </button>
         <div class="project-card__detail">
           <div class="project-card__media">
-            <a href="https://www.instagram.com/freckleeyewear/" target="_blank" rel="noopener noreferrer" class="project-card__img-slot project-card__img-slot--link">
-              <span class="project-card__img-label">[FRECKLE EYEWEAR -- PULL FROM @freckleeyewear ON INSTAGRAM]</span>
-              <span class="project-card__img-cta">View @freckleeyewear &rarr;</span>
-            </a>
+            <div class="project-card__reels">
+              <button type="button" class="project-card__reel" data-cc-open="meet-the-space" aria-label="Play: Meet the Space"><img src="../assets/content-creation/meet-the-space.webp" alt="" loading="lazy" width="720" height="1280"><span class="project-card__reel-play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2.5v9a.5.5 0 0 0 .76.43l7.2-4.5a.5.5 0 0 0 0-.86l-7.2-4.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg></span></button>
+              <button type="button" class="project-card__reel" data-cc-open="framed-new-collection" aria-label="Play: FRAMED: New Collection Lands"><img src="../assets/content-creation/framed-new-collection.webp" alt="" loading="lazy" width="720" height="1280"><span class="project-card__reel-play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2.5v9a.5.5 0 0 0 .76.43l7.2-4.5a.5.5 0 0 0 0-.86l-7.2-4.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg></span></button>
+              <button type="button" class="project-card__reel" data-cc-open="sundowners-in-the-garden" aria-label="Play: Sundowners in the Garden"><img src="../assets/content-creation/sundowners-in-the-garden.webp" alt="" loading="lazy" width="720" height="1280"><span class="project-card__reel-play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2.5v9a.5.5 0 0 0 .76.43l7.2-4.5a.5.5 0 0 0 0-.86l-7.2-4.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg></span></button>
+              <button type="button" class="project-card__reel" data-cc-open="airport-ad-bvlgari-tom-ford" aria-label="Play: Airport Screen Ad: Bvlgari and Tom Ford"><img src="../assets/content-creation/airport-ad-bvlgari-tom-ford.webp" alt="" loading="lazy" width="720" height="1280"><span class="project-card__reel-play" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M4 2.5v9a.5.5 0 0 0 .76.43l7.2-4.5a.5.5 0 0 0 0-.86l-7.2-4.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg></span></button>
+            </div>
+            <a href="https://www.instagram.com/freckleeyewear/" target="_blank" rel="noopener noreferrer" class="project-card__img-cta project-card__reels-link">View @freckleeyewear &rarr;</a>
           </div>
           <div class="project-card__detail-inner">
             <div class="detail-col">
@@ -151,7 +172,7 @@
                 <span class="detail-section__label">Brand / Business</span>
                 <p class="detail-brand-item"><strong>What it is.</strong> Freckle Eyewear is a luxury multi-brand eyewear boutique at OR Tambo's Duty Free Mall. They carry Tom Ford, Loewe, Bulgari, Chopard, Zegna, and Celine -- and were the first retailer to launch Loewe eyewear in South Africa. That last detail matters. It's the kind of thing that sets tone.</p>
                 <p class="detail-brand-item"><strong>What it does.</strong> Curated luxury eyewear for discerning travellers. The boutique alternative to the big optical chains at the airport -- and the audience is walking through with money to spend and time to browse.</p>
-                <p class="detail-brand-item"><strong>Who it's for.</strong> Local and international travellers who know what they're looking for. People who want the real thing, not the airport version of it. [CONFIRM: how long the relationship has run]</p>
+                <p class="detail-brand-item"><strong>Who it's for.</strong> Local and international travellers who know what they're looking for. People who want the real thing, not the airport version of it. Freckle has been a client for two years.</p>
               </div>
               <div class="detail-section">
                 <span class="detail-section__label">Work Produced</span>
@@ -227,6 +248,8 @@
 
   <script src="../js/main.js"></script>
   <script src="../js/work.js"></script>
+  <script src="../js/content-showcase-data.js"></script>
+  <script src="../js/content-showcase.js"></script>
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>

@@ -162,7 +162,7 @@ Content audit of existing nail photography and testimonials, structuring the ser
 ### Freckle Eyewear (Content Creation)
 
 **Brand/Business**
-Freckle Eyewear is a luxury multi-brand sunglass boutique based in Johannesburg, with its flagship location in the Duty Free Mall at OR Tambo International Airport. They carry designer eyewear from Tom Ford, Loewe, Bulgari, Chopard, Zegna, and Celine, and were the first retailer to launch Loewe eyewear in South Africa. Their audience is discerning local and international travellers looking for authentic, curated luxury eyewear rather than mass-market stock, positioned as the boutique alternative to the big optical chains at the airport. Freckle is a Nental retainer client, [CONFIRM: how long the relationship has run].
+Freckle Eyewear is a luxury multi-brand sunglass boutique based in Johannesburg, with its flagship location in the Duty Free Mall at OR Tambo International Airport. They carry designer eyewear from Tom Ford, Loewe, Bulgari, Chopard, Zegna, and Celine, and were the first retailer to launch Loewe eyewear in South Africa. Their audience is discerning local and international travellers looking for authentic, curated luxury eyewear rather than mass-market stock, positioned as the boutique alternative to the big optical chains at the airport. Freckle is a Nental retainer client and has been a client for two years.
 
 **Work Produced**
 Ongoing content for Freckle's paid social and Instagram presence (@freckleeyewear, 7,700+ followers), including product and lifestyle photography direction, and a Tom Ford-focused piece produced as AI video content. Assets rotate around new stock drops, seasonal pushes, and always-on brand awareness.

@@ -1,0 +1,6 @@
+# Internal files: kept in the repo, never deployed
+.claude
+SESSION_NOTES_*.md
+work-page-copy.md
+graphify-out
+.env*
