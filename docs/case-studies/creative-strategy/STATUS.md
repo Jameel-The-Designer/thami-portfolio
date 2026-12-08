@@ -8,6 +8,8 @@ Last updated: 2026-12-08. Not deployed (docs/ is in .vercelignore).
 - Preview (needs a Vercel login, or a share link from the Vercel dashboard):
   https://thami-portfolio-git-case-s-d1dad4-jameel-the-designers-projects.vercel.app/work/creative-strategy
 - Waiting on Thami: an explicit "ship it", plus answers to "Facts to confirm" 1 to 5 at the bottom of `case-study.md` in this folder.
+- Before merging: rebase this branch on the latest `main` (another session added source media and an encode toolkit to `main` the same evening, and both sides touched `.vercelignore`: keep every line from both).
+- The original PC used for this work may be wiped. Everything needed is in this repo. Nothing lives only on that machine except `.env.local` and `.vercel/` (recreate as below) and Claude's own local memory notes, whose content is covered by this file.
 
 ## How deploys work now
 
@@ -51,7 +53,8 @@ Not in git on purpose (the repo is public):
 
 ## Verification (2026-12-08)
 
-- Screens checked at 375, 768, 1280, 1536 locally and 375, 1280 on the preview: no horizontal scroll, all 18 images and the video load, headings in order, table stacks into cards under 640px.
+- Screens checked at 375, 768, 1280, 1536 locally and on the preview: no horizontal scroll, all 18 images and the video load, headings in order, table stacks into cards under 640px.
+- Full-page screenshots of the final preview: `screenshots/creative-strategy-{375,768,1280,1536}.jpg` in this folder. In full-page captures the fixed header appears mid-image and the footer columns look empty because they fade in on scroll; both are fine in a real browser.
 - Grep clean: no em dashes, TODO, [ADD, "cooking", "15 July", no figures in Results.
 - Lighthouse, local (mobile / desktop): performance 61 / 53, accessibility 92 / 95, best practices 96 / 96, SEO 100 / 100.
 - Lighthouse, preview (mobile / desktop): performance 54 / 83, accessibility 92 / 95, best practices 96 / 96, SEO 66 / 66 (previews are noindex; production will not be).
