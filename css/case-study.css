@@ -275,6 +275,7 @@
   .cs-table tbody tr + tr { margin-top: 12px; }
   .cs-table tbody th { width: auto; background: var(--bg); }
   .cs-table td + td { border-left: 0; }
+  .cs-table tbody tr:last-child > * { border-bottom: 1px solid var(--border); }
   .cs-table tbody tr > *:last-child { border-bottom: 0; }
   .cs-table td::before {
     content: attr(data-label);
