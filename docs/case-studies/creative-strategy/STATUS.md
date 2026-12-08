@@ -8,8 +8,8 @@ Last updated: 2026-12-08. Not deployed (docs/ is in .vercelignore).
 - Preview (needs a Vercel login, or a share link from the Vercel dashboard):
   https://thami-portfolio-git-case-s-d1dad4-jameel-the-designers-projects.vercel.app/work/creative-strategy
 - Waiting on Thami: an explicit "ship it", plus answers to "Facts to confirm" 1 to 5 at the bottom of `case-study.md` in this folder.
-- Before merging: rebase this branch on the latest `main` (another session added source media and an encode toolkit to `main` the same evening, and both sides touched `.vercelignore`: keep every line from both).
-- The original PC used for this work may be wiped. Everything needed is in this repo. Nothing lives only on that machine except `.env.local` and `.vercel/` (recreate as below) and Claude's own local memory notes, whose content is covered by this file.
+- This branch is rebased on `main` at dcddbfb (source media, encode toolkit and README added by another session the same evening). If `main` moves again, rebase before merging; if `.vercelignore` conflicts, keep every line from both sides.
+- The original PC used for this work may be wiped. Everything needed is in this repo. Nothing lives only on that machine except `.env.local` (recreate as below) and Claude's own local memory notes, whose content is covered by this file.
 
 ## How deploys work now
 
@@ -27,9 +27,8 @@ git checkout case-study/creative-strategy
 npx serve .        # local preview with clean URLs, open /work/creative-strategy
 ```
 
-Not in git on purpose (the repo is public):
-- `.env.local` holds a Vercel token. Recreate with `npx vercel link --project thami-portfolio` then `npx vercel env pull`.
-- `.vercel/` is the per-machine project link. `npx vercel link` recreates it.
+- `.vercel/project.json` (project and team IDs, not secret) is committed, so the Vercel CLI is already linked after cloning. Log in once with `npx vercel login`.
+- Not in git on purpose (the repo is public): `.env.local`, which holds a Vercel token. Only needed for CLI work; recreate with `npx vercel env pull`.
 
 ## Files
 
